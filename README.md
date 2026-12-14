@@ -1,4 +1,5 @@
 # 拾词输入法 · PickWord（项目代号，提交软著前可改名）
+[![ci](https://github.com/xuange-hu/pickword-ime/actions/workflows/ci.yml/badge.svg)](https://github.com/xuange-hu/pickword-ime/actions/workflows/ci.yml)
 
 > 打字顺便学外语的开源 Android 输入法。候选词旁显示所学语言的译词与词性，
 > 并内置"生词本 + 间隔复习"的主动学习闭环。离线优先、零数据上传、GPL-3.0 开源。
